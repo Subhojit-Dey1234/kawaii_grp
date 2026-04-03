@@ -1,3 +1,5 @@
+import kawaiiLogo from './assets/kawaii-logo.svg'
+
 const navItems = [
   'Search',
   'About Us',
@@ -173,12 +175,14 @@ function App() {
       <header className="border-b border-[#ececec]">
         <div className="mx-auto flex max-w-[1180px] flex-col gap-6 px-4 py-5 lg:flex-row lg:items-center lg:justify-between">
           <a href="/" className="flex items-center gap-4">
-            <div className="flex h-14 w-14 items-center justify-center rounded-full bg-[#d70f30] text-2xl font-bold text-white">
-              K
-            </div>
-            <div>
-              <div className="text-[28px] font-bold leading-none text-[#111111]">
-                Kawaii Bangladesh
+            <img
+              src={kawaiiLogo}
+              alt="Kawaii Group"
+              className="h-12 w-auto sm:h-14"
+            />
+            <div className="hidden sm:block">
+              <div className="text-[12px] uppercase tracking-[0.16em] text-[#777777]">
+                Bangladesh
               </div>
               <div className="mt-1 text-[12px] uppercase tracking-[0.16em] text-[#777777]">
                 Recruitment Agency & HR Solutions
